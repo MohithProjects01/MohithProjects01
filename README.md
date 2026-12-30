@@ -1,21 +1,9 @@
-# Hi, I’m Mohith 👋
+# Hi, I’m MOHITH S 👋
 
 **3rd-year Computer Science Engineering student in Bengaluru**, building with machine learning and full-stack tools.
 
-- 🔭 Building **AlphaShield AI**, an ML platform for NSE stock-market analysis
 - 🧠 Practising Data Structures, Algorithms and Competitive Programming
 - 🌱 Exploring AI/ML and open source
-
-## 🚀 Featured project: AlphaShield AI
-
-A college mini-project for studying the Indian stock market.
-
-- Anomaly and manipulation detection
-- Regime-aware Monte Carlo stress testing
-- Algorithmic backtesting and options volatility analysis
-- Sentiment, sector and macro dashboards
-
-**Stack:** Next.js · React · FastAPI · SQLite · scikit-learn · hmmlearn
 
 ## 🛠️ Tech stack
 
